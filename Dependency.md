@@ -1,7 +1,7 @@
 
-# To get the dependency into your build:
+**To get the dependency into your build:**
 
-## Step 1. Add the JitPack repository to your build file
+Step 1. Add the JitPack repository to your build file
 
 Add it in your root build.gradle at the end of repositories:
 
@@ -14,7 +14,7 @@ allprojects {
 }
 ```
 
-## Step 2. Add the dependency to your module
+Step 2. Add the dependency to your module
 
 ```
 dependencies {
