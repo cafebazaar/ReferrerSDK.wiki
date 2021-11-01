@@ -1,1 +1,1 @@
-Welcome to the ReferrerSDK wiki!
+You can use the CafeBazaar's Referrer SDK to retrieve referral content from CafeBazaar. The Referrer SDK is written in the Kotlin programming language and is a wrapper for the Android Interface Definition Language (AIDL) file that defines the interface to the Referrer service. You can use the Referrer SDK to simplify your development process.
