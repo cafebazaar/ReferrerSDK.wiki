@@ -14,10 +14,11 @@ allprojects {
 }
 ```
 
-Step 2. Add the dependency to your module
+Step 2. Add the following line to the dependencies section of the `build.gradle` file for your app:
 
 ```
 dependencies {
+        ...
 	implementation 'com.github.cafebazaar:ReferrerSDK:Tag'
 }
 ```
